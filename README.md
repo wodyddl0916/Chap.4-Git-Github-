@@ -12,7 +12,7 @@
 
 ![문제 1 디렉터리 구조](docs/images/problem1-tree.png)
 
-![압축 파일 생성 및 단어 수 출력](docs/images/archive-and-word-count.png)
+![압축 파일 생성 결과](docs/images/problem1-archive.png)
 
 ### 2. 파일 복사, 이름 변경 및 출력
 기본 작업으로 `original.txt`에 세 줄을 작성하고 `backup.txt`로 복사했습니다. 이후 `original.txt`의 이름을 `data.txt`로 바꾸고, `tail -n 2`로 마지막 두 줄을 출력했습니다.
@@ -21,7 +21,7 @@
 
 ![문제 2 파일 작업](docs/images/problem2-file-operations.png)
 
-![단어 수 출력 장면](docs/images/archive-and-word-count.png)
+![단어 수 출력 장면](docs/images/problem2-word-count.png)
 
 ### 3. 파일 권한 설정
 기본 작업으로 `private.sh`에 `echo "Sensitive information"`을 작성했습니다. `chmod 500 private.sh`를 실행하고 `ls -l`로 소유자에게 읽기와 실행 권한만 있는지 확인했습니다.
@@ -30,7 +30,7 @@
 
 ![문제 3 권한 설정](docs/images/problem3-permissions.png)
 
-![권한 변경 기록 장면](docs/images/change-log-count-pid.png)
+![권한 변경 기록 장면](docs/images/problem3-change-log.png)
 
 ### 4. 로그 파일 검색
 기본 작업으로 `logs/app.log`, `logs/error.log`, `logs/old_logs/app_old.log` 빈 파일 세 개를 만들고, `find`로 경로를 출력했습니다.
@@ -39,7 +39,7 @@
 
 ![문제 4 로그 검색](docs/images/problem4-find.png)
 
-![로그 파일 개수 출력 장면](docs/images/change-log-count-pid.png)
+![로그 파일 개수 출력 장면](docs/images/problem4-count-logs.png)
 
 ### 5. SSH 프로세스 확인
 기본 작업으로 `ps -ef`와 `grep '[s]sh'`를 이용해 SSH 관련 프로세스를 검색했습니다. `[s]sh` 패턴을 사용해 grep 명령 자체가 결과에 포함되는 것을 피했습니다.
@@ -48,7 +48,7 @@
 
 ![문제 5 SSH 검색 명령](docs/images/problem5-grep-command.png)
 
-![SSH 프로세스 PID 출력 장면](docs/images/change-log-count-pid.png)
+![SSH 프로세스 PID 출력 장면](docs/images/problem5-pid.png)
 
 ## 추가 스크립트
 
