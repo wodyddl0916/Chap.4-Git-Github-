@@ -22,7 +22,7 @@ PDF의 1~5번 요구사항을 Bash 스크립트로 구현했습니다. 각 스�
 
 1. ~/mydir/subdir1/file1.txt, ~/mydir/subdir2/file2.txt 구조 생성, 트리 출력, ~/mydir.tar 압축 파일 생성
 2. ~/original.txt에 지정 문구 저장, ~/backup.txt 복사, ~/data.txt로 이름 변경, 마지막 두 줄과 단어 수 출력
-3. ~/private.sh에 민감 정보 출력문 작성, 소유자만 읽기/쓰기/실행할 수 있도록 권한을 700으로 설정, 이전/이후 권한을 ~/change_log.txt에 기록
+3. ~/private.sh에 민감 정보 출력문 작성, 소유자에게 읽기와 실행만 허용하도록 권한을 500으로 설정, 이전/이후 권한을 ~/change_log.txt에 기록
 4. ~/logs의 로그 파일 구조 생성, 홈 디렉터리에서 *.log 파일 경로와 개수 출력
 5. 실행 중인 프로세스 중 이름에 ssh가 포함된 프로세스의 PID만 출력하고 grep 프로세스는 제외
 
