@@ -28,3 +28,15 @@ PDF의 1~5번 요구사항을 Bash 스크립트로 구현했습니다. 각 스�
 
 ## Git 변경 이력
 문제 1~5의 기존 터미널 작업은 사용자가 제출한 캡처로 확인하고, 이 저장소에는 각 문제의 Bash 구현과 이후 수정 사항을 별도 커밋으로 기록합니다. 기존 터미널 저장소의 Git 이력을 이 저장소에 복제한 것은 아닙니다.
+
+
+## Existing individual task files
+The original terminal task files are kept in task1 through task4. The added scripts are stored beside those files to reflect the captured task layout.
+
+- task1/archive.sh: archives mydir as mydir.tar
+- task2/word_count.sh: counts words in data.txt
+- task3/change_permission.sh: sets private.sh to mode 500 and appends permission details to change_log.txt
+- task4/count_logs.sh: lists and counts log files under task4/logs
+- task5/ssh_pid.sh: prints PIDs for processes whose command name contains ssh
+
+The combined scripts under scripts/ remain available as well. The current GitHub history records these additions after the earlier repository commits. The local WSL history shown in screenshots was not imported as Git commit history.
